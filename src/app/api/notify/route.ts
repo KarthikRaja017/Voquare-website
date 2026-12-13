@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { promises as fs } from "fs";
 import path from "path";
+import { syncNotifyAndEmail } from "@/lib/sheets-and-notify";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SOURCES = ["homepage", "for-clinics", "about"] as const;
@@ -42,17 +43,37 @@ export async function POST(req: Request) {
   const existing = signups.find((s) => s.email === email);
   if (existing) {
     return NextResponse.json(
-      { ok: true, message: "You're already on the launch list - we'll email you when Voquare goes live." },
+      { ok: true, message: "You're already on the launch list - we'll email you when Voqare goes live." },
       { status: 200 },
     );
   }
 
-  signups.push({ email, source, createdAt: new Date().toISOString() });
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  await fs.writeFile(file, JSON.stringify(signups, null, 2) + "\n", "utf-8");
+  const submission: Signup = {
+    email,
+    source,
+    createdAt: new Date().toISOString(),
+  };
+
+  let savedLocally = false;
+  try {
+    signups.push(submission);
+    await fs.mkdir(path.dirname(file), { recursive: true });
+    await fs.writeFile(file, JSON.stringify(signups, null, 2) + "\n", "utf-8");
+    savedLocally = true;
+  } catch (err) {
+    console.warn("[voquare/notify] local file persistence skipped:", err);
+  }
+
+  const integration = await syncNotifyAndEmail(submission);
+  if (!savedLocally && !integration.sheetSynced) {
+    return NextResponse.json(
+      { error: "Unable to save your signup right now. Please try again." },
+      { status: 500 },
+    );
+  }
 
   return NextResponse.json(
-    { ok: true, message: "You're on the launch list. We'll email you when Voquare goes live." },
+    { ok: true, message: "You're on the launch list. We'll email you when Voqare goes live." },
     { status: 201 },
   );
 }

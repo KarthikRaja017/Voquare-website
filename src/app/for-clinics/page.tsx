@@ -20,9 +20,9 @@ import Reveal from '@/components/ui/Reveal';
 import { FAQS, FEATURES, INCLUDED, ROLES } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: 'For Clinics - Voquare',
+  title: 'For Clinics - Voqare',
   description:
-    'Voquare for clinic owners and admins: the full feature tour - patients, appointments, medical records, billing, staff and permissions - plus simple per-clinic pricing and a demo.',
+    'Voqare for clinic owners and admins: the full feature tour - patients, appointments, medical records, billing, staff and permissions - plus simple per-clinic pricing and a demo.',
 };
 
 const FEATURE_ICONS = {
@@ -47,7 +47,7 @@ const CALLOUTS = [
   {
     icon: Monitor,
     title: 'Desktop app, same website',
-    text: 'Prefer an app on the reception computer? The Voquare desktop app opens the same website - same login, same data, no second system to learn.',
+    text: 'Prefer an app on the reception computer? The Voqare desktop app opens the same website - same login, same data, no second system to learn.',
   },
   {
     icon: CloudOff,
@@ -75,7 +75,7 @@ export default function ForClinicsPage() {
               Run the whole clinic from one calm screen.
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
-              Voquare replaces the register, the diary, the billing book and the
+              Voqare replaces the register, the diary, the billing book and the
               scattered spreadsheets with one system your staff can actually
               keep up with - from the front desk to the doctor&apos;s room to
               billing.
@@ -287,18 +287,17 @@ export default function ForClinicsPage() {
           <Reveal>
             <h2 className="text-3xl sm:text-4xl">Book a demo.</h2>
             <p className="mt-4 leading-relaxed text-muted">
-              Tell us about your clinic and we will walk you through Voquare
-              with your own workflows in mind - the front desk, the
-              doctor&apos;s room, billing and the patient portal.
+              Tell us about your clinic and we will walk you through Voqare with
+              your own workflows in mind - the front desk, the doctor&apos;s
+              room, billing and the patient portal.
             </p>
             <p className="mt-6 text-sm text-muted">
               Prefer email? Write to{' '}
               <a
-                href="mailto:contact@voquare.com"
+                href="mailto:contact@Voqare.com"
                 className="font-semibold text-teal-deep underline underline-offset-2">
-                contact@voquare.com
+                contact@Voqare.com
               </a>{' '}
-              <span className="text-muted/70">(placeholder address)</span>.
             </p>
           </Reveal>
           <Reveal delay={0.1}>

@@ -13,16 +13,16 @@ import NotifyForm from '@/components/ui/NotifyForm';
 import Reveal from '@/components/ui/Reveal';
 
 export const metadata: Metadata = {
-  title: 'About - Voquare',
+  title: 'About - Voqare',
   description:
-    'What Voquare is, who it is for, and the principles behind it: calm software, auditability and patient safety - for small and mid-sized clinics in India.',
+    'What Voqare is, who it is for, and the principles behind it: calm software, auditability and patient safety - for small and mid-sized clinics in India.',
 };
 
 const PRINCIPLES = [
   {
     icon: Leaf,
     title: 'Calm software',
-    text: 'A clinic day is busy enough. Voquare stays quiet: one dashboard, clear labels, no clutter, no shouting for attention. Staff should feel steadier after opening it, not more rushed.',
+    text: 'A clinic day is busy enough. Voqare stays quiet: one dashboard, clear labels, no clutter, no shouting for attention. Staff should feel steadier after opening it, not more rushed.',
   },
   {
     icon: Eye,
@@ -64,13 +64,13 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8 lg:pb-20 lg:pt-16">
           <Reveal>
             <p className="text-sm font-semibold uppercase tracking-wider text-teal">
-              About Voquare
+              About Voqare
             </p>
             <h1 className="mt-3 text-4xl font-semibold leading-[1.08] sm:text-5xl">
               Software that lets clinics be clinics.
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
-              Voquare is web software for clinics. Staff open the clinic&apos;s
+              Voqare is web software for clinics. Staff open the clinic&apos;s
               web address in a browser and log in - and everything the clinic
               day needs is there: patients, appointments, medical records,
               billing, staff and permissions.
@@ -96,7 +96,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <Reveal>
-              <h2 className="text-3xl sm:text-4xl">Who Voquare is for.</h2>
+              <h2 className="text-3xl sm:text-4xl">Who Voqare is for.</h2>
               <p className="mt-4 leading-relaxed text-muted">
                 Small and mid-sized clinics in India first - family clinics,
                 multi-doctor practices, speciality clinics and the teams around
@@ -105,7 +105,7 @@ export default function AboutPage() {
                 missed note or a lost bill is a real problem.
               </p>
               <p className="mt-4 leading-relaxed text-muted">
-                Voquare is built for that day: registration at the desk, a
+                Voqare is built for that day: registration at the desk, a
                 calendar the whole team can read, notes the doctor signs and
                 trusts, and billing that reconciles at the end of it.
               </p>
@@ -166,7 +166,7 @@ export default function AboutPage() {
         className="scroll-mt-24 mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <Reveal>
           <p className="text-sm font-semibold uppercase tracking-wider text-teal">
-            Where Voquare is going
+            Where Voqare is going
           </p>
           <h2 className="mt-2 max-w-2xl text-3xl sm:text-4xl">
             A short roadmap, stated plainly.
@@ -197,18 +197,15 @@ export default function AboutPage() {
             <div>
               <h2 className="text-3xl text-white sm:text-4xl">Talk to us.</h2>
               <p className="mt-4 max-w-md leading-relaxed text-white/80">
-                Questions about Voquare, a demo for your clinic, or early access
+                Questions about Voqare, a demo for your clinic, or early access
                 - write to us and we will reply.
               </p>
               <p className="mt-6 text-lg">
                 <a
-                  href="mailto:contact@voquare.com"
+                  href="mailto:contact@Voqare.com"
                   className="font-semibold text-white underline underline-offset-4">
-                  contact@voquare.com
+                  contact@Voqare.com
                 </a>
-                <span className="ml-2 text-sm text-white/60">
-                  (placeholder address)
-                </span>
               </p>
               <CtaButton
                 href="/for-clinics#demo"

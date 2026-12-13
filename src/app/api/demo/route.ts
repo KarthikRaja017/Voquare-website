@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { promises as fs } from "fs";
 import path from "path";
+import { syncDemoAndNotify } from "@/lib/sheets-and-notify";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -66,9 +67,31 @@ export async function POST(req: Request) {
     );
   }
 
-  requests.push({ name, clinicName, contact, doctors, createdAt: new Date().toISOString() });
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  await fs.writeFile(file, JSON.stringify(requests, null, 2) + "\n", "utf-8");
+  const submission: DemoRequest = {
+    name,
+    clinicName,
+    contact,
+    doctors,
+    createdAt: new Date().toISOString(),
+  };
+
+  let savedLocally = false;
+  try {
+    requests.push(submission);
+    await fs.mkdir(path.dirname(file), { recursive: true });
+    await fs.writeFile(file, JSON.stringify(requests, null, 2) + "\n", "utf-8");
+    savedLocally = true;
+  } catch (err) {
+    console.warn("[voquare/demo] local file persistence skipped:", err);
+  }
+
+  const integration = await syncDemoAndNotify(submission);
+  if (!savedLocally && !integration.sheetSynced) {
+    return NextResponse.json(
+      { error: "Unable to save your demo request right now. Please try again." },
+      { status: 500 },
+    );
+  }
 
   return NextResponse.json(
     { ok: true, message: "Demo request received. We'll be in touch soon to schedule your walkthrough." },

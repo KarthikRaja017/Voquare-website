@@ -1,6 +1,6 @@
-# Voquare - Calm clinic management software
+# Voqare - Calm clinic management software
 
-Pre-launch marketing website for **Voquare**, web software for clinics in India:
+Pre-launch marketing website for **Voqare**, web software for clinics in India:
 patients, appointments, medical records, billing, staff and permissions - in one
 calm, auditable place. Built with Next.js 16 (App Router), TypeScript, Tailwind
 CSS 4, HeroUI and Framer Motion.
@@ -24,7 +24,7 @@ list and demo requests are stored in local JSON files (see below).
   "built for real clinic workflows", FAQ, launch signup.
 - `/for-clinics` - For clinic owners/admins: full feature tour, role cards,
   pricing approach, desktop app / backups / audit log callouts, demo request form.
-- `/about` - What Voquare is, who it is for (small/mid clinics in India first),
+- `/about` - What Voqare is, who it is for (small/mid clinics in India first),
   principles, roadmap, contact.
 
 ## Email signup & demo requests
@@ -57,7 +57,7 @@ Deliberately different from the NahiQ website it is modelled on:
   because a component (`as={Link}`) cannot be passed as a prop across the RSC
   boundary.
 - **Logo:** generated mark - a clean geometric "V" with a soft pulse line in
-  deep teal - at `public/brand_assets/voquare-logo.png`. The mark has a white
+  deep teal - at `public/brand_assets/Voqare-logo.png`. The mark has a white
   background, so it is always shown inside a white rounded tile, proportions
   and colours untouched, in the navigation, footer and mobile menu. The favicon
   (`public/favicon.ico`, `public/favicon.png`) and `public/apple-touch-icon.png`
@@ -80,7 +80,7 @@ care 1559757148-5c350d0d3c56.
 
 - **Pricing:** intentionally not invented. The For Clinics page states
   "Simple per-clinic pricing - talk to us" with a what's-included list.
-- **Contact email:** `contact@voquare.com` is a placeholder, marked as such
+- **Contact email:** `contact@Voqare.com` is a placeholder, marked as such
   wherever it appears.
 - **Testimonials:** none - the site deliberately uses a "built for real clinic
   workflows" section instead of invented quotes.
@@ -102,6 +102,6 @@ src/
   lib/data.ts             Features, roles, FAQs, what's-included
 data/                     signups.json, demo-requests.json (pre-launch lists)
 public/
-  brand_assets/           voquare-logo.png, voquare-mark.png
+  brand_assets/           Voqare-logo.png, Voqare-mark.png
   images/                 Unsplash clinic photography (local copies)
 ```

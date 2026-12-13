@@ -20,15 +20,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://voquare.com'),
+  metadataBase: new URL('https://Voqare.com'),
   title: {
-    default: 'Voquare - Calm clinic management software',
-    template: '%s | Voquare',
+    default: 'Voqare - Calm clinic management software',
+    template: '%s | Voqare',
   },
   description:
-    'Voquare is web software for clinics in India: patients, appointments, medical records, billing, staff and permissions - in one calm, auditable place.',
+    'Voqare is web software for clinics in India: patients, appointments, medical records, billing, staff and permissions - in one calm, auditable place.',
   keywords: [
-    'Voquare',
+    'Voqare',
     'clinic management software',
     'clinic software India',
     'patient records',
@@ -37,14 +37,33 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: 'website',
-    siteName: 'Voquare',
-    title: 'Voquare - Calm clinic management software',
+    siteName: 'Voqare',
+    title: 'Voqare - Calm clinic management software',
     description:
       'Patients, appointments, medical records, billing, staff and permissions - one calm system for your clinic.',
+    images: [
+      {
+        url: '/favicon.png?v=2',
+        width: 512,
+        height: 512,
+        alt: 'Voqare logo',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Voqare - Calm clinic management software',
+    description:
+      'Patients, appointments, medical records, billing, staff and permissions - one calm system for your clinic.',
+    images: ['/favicon.png?v=2'],
   },
   icons: {
-    icon: '/favicon.ico',
-    apple: '/apple-touch-icon.png',
+    icon: [
+      { url: '/favicon.ico?v=2', sizes: 'any' },
+      { url: '/favicon.png?v=2', type: 'image/png', sizes: '512x512' },
+    ],
+    shortcut: '/favicon.ico?v=2',
+    apple: '/apple-touch-icon.png?v=2',
   },
 };
 

@@ -46,12 +46,12 @@ export const ROLES = [
 
 export const FAQS = [
   {
-    q: "How does Voquare work - do we install anything?",
+    q: "How does Voqare work - do we install anything?",
     a: "No installation. Staff open your clinic's web address in a browser and log in. There is also a desktop app that opens the same website, for clinics that prefer an app on the reception computer.",
   },
   {
     q: "Is our data safe if the internet drops?",
-    a: "Voquare shows a clear network/offline banner so staff always know the connection state, and your data is backed up nightly, with backups kept for 14 days.",
+    a: "Voqare shows a clear network/offline banner so staff always know the connection state, and your data is backed up nightly, with backups kept for 14 days.",
   },
   {
     q: "Who can see what in the clinic?",
@@ -66,12 +66,12 @@ export const FAQS = [
     a: "Yes - the patient portal shows patients their own appointments, bills, prescriptions and lab results, only where you have allowed it.",
   },
   {
-    q: "How much does Voquare cost?",
+    q: "How much does Voqare cost?",
     a: "Simple per-clinic pricing - talk to us. There is no per-order commission and no hidden per-patient fee. Request a demo and we will work out what fits your clinic.",
   },
   {
-    q: "When can our clinic start using Voquare?",
-    a: "Voquare is in pre-launch. Join the launch list or request a demo and we will bring your clinic on as onboarding opens, starting with small and mid-sized clinics in India.",
+    q: "When can our clinic start using Voqare?",
+    a: "Voqare is in pre-launch. Join the launch list or request a demo and we will bring your clinic on as onboarding opens, starting with small and mid-sized clinics in India.",
   },
 ] as const;
 

@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Card, CardBody, Chip } from '@/components/ui/heroui';
+import { Card, CardBody } from '@/components/ui/heroui';
 import CtaButton from '@/components/ui/CtaButton';
 import {
   ArrowRight,
-  Bell,
   CalendarDays,
   CheckCircle2,
   ClipboardList,
@@ -25,9 +24,9 @@ import Reveal from '@/components/ui/Reveal';
 import { FAQS, FEATURES, ROLES } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: 'Voquare - Calm clinic management software',
+  title: 'Voqare - Calm clinic management software',
   description:
-    'Voquare is web software for clinics in India: patients, appointments, medical records, billing, staff and permissions - in one calm, auditable place.',
+    'Voqare is web software for clinics in India: patients, appointments, medical records, billing, staff and permissions - in one calm, auditable place.',
 };
 
 const FEATURE_ICONS = {
@@ -85,104 +84,105 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="overflow-hidden">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8 lg:pb-24 lg:pt-20">
+      <section className="relative overflow-hidden bg-gradient-to-b from-cream via-cream to-teal-pale/65">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute -right-24 -top-24 h-[460px] w-[460px] rounded-full bg-teal-soft/80 blur-3xl"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute -bottom-24 left-1/4 h-[340px] w-[340px] rounded-full bg-sage-soft/75 blur-3xl"
+        />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-10 sm:px-6 lg:grid-cols-[1fr_1.12fr] lg:gap-10 lg:px-8 lg:pb-20 lg:pt-14">
           <Reveal>
-            <Chip
-              variant="flat"
-              color="success"
-              className="bg-teal-soft text-teal-deep"
-              radius="full">
+            <div className="inline-flex items-center gap-2 rounded-full border border-teal/15 bg-teal-soft/90 px-3.5 py-1.5 text-[13px] font-medium text-teal-deep">
+              <span className="h-2 w-2 rounded-full bg-teal" aria-hidden />
               Pre-launch · Built for clinics in India
-            </Chip>
-            <h1 className="mt-5 text-[42px] font-semibold leading-[1.05] sm:text-6xl">
-              The calm way to run your clinic.
+            </div>
+            <h1 className="mt-5 text-[42px] font-semibold leading-[1.04] tracking-tight sm:text-[54px] lg:text-[60px]">
+              The <span className="text-teal-deep">calm way</span> to run your
+              clinic.
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
-              Voquare brings patients, appointments, medical records, billing,
+              Voqare brings patients, appointments, medical records, billing,
               staff and permissions into one quiet, reliable system - so your
               team can focus on care, not paperwork.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3.5">
               <CtaButton
                 href="/for-clinics#demo"
-                className="font-semibold"
+                className="font-semibold shadow-[0_12px_28px_rgba(15,118,110,0.22)]"
                 endContent={<ArrowRight className="h-5 w-5" aria-hidden />}>
                 Book a demo
               </CtaButton>
               <CtaButton
                 href="#launch"
                 variant="bordered"
-                className="border-teal/40 bg-white font-semibold text-teal-deep">
+                className="border-teal/35 bg-white/90 font-semibold text-teal-deep hover:bg-teal-pale">
                 Join the launch list
               </CtaButton>
             </div>
-            <p className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
-              <span className="inline-flex items-center gap-1.5">
-                <Lock className="h-4 w-4 text-teal" aria-hidden /> Strong
-                passwords &amp; account lockout
+            <div className="mt-7 flex flex-wrap items-center gap-2.5 text-[13px] text-muted">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white/80 px-3 py-1.5">
+                <Lock className="h-3.5 w-3.5 text-teal" aria-hidden /> Strong
+                passwords &amp; lockout
               </span>
-              <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck className="h-4 w-4 text-teal" aria-hidden /> Full
-                audit log
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white/80 px-3 py-1.5">
+                <ShieldCheck className="h-3.5 w-3.5 text-teal" aria-hidden />{' '}
+                Full audit log
               </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Monitor className="h-4 w-4 text-teal" aria-hidden /> Web +
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white/80 px-3 py-1.5">
+                <Monitor className="h-3.5 w-3.5 text-teal" aria-hidden /> Web +
                 desktop app
               </span>
-            </p>
+            </div>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="relative">
-              <div className="overflow-hidden rounded-[28px] shadow-[0_24px_60px_rgba(14,95,91,0.18)]">
-                <Image
-                  src="/images/hero-doctor.jpg"
-                  alt="A doctor reviewing patient records on a tablet"
-                  width={1200}
-                  height={900}
-                  className="aspect-[4/3] w-full object-cover"
-                  priority
-                />
-              </div>
-              <Card
-                className="absolute -bottom-5 left-4 border border-line bg-white/95 shadow-lg sm:left-6"
-                radius="lg">
-                <CardBody className="flex flex-row items-center gap-3 px-4 py-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-teal-soft text-teal-deep">
-                    <Bell className="h-5 w-5" aria-hidden />
-                  </span>
-                  <div>
-                    <p className="text-sm font-semibold text-ink">
-                      Reminder sent
-                    </p>
-                    <p className="text-xs text-muted">
-                      Arjun Nair · 09:20 with Dr. Rao
-                    </p>
-                  </div>
-                </CardBody>
-              </Card>
+            <div className="mx-auto w-full max-w-[640px] lg:max-w-none">
+              <Image
+                src="/Futuristic Healthcare App Dashboard Cluster.png"
+                alt="3D medical clipboard, calendar, stethoscope, and health record illustration"
+                width={1536}
+                height={1024}
+                className="block h-auto w-full select-none drop-shadow-[0_18px_36px_rgba(14,95,91,0.12)]"
+                priority
+              />
             </div>
           </Reveal>
         </div>
       </section>
 
       {/* Trust strip */}
-      <section className="border-y border-line bg-white/90">
-        <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
-          <div className="no-scrollbar flex items-center justify-start gap-2 overflow-x-auto py-0.5 lg:justify-center xl:gap-2.5">
-            {PILLARS.map((pillar) => {
-              const Icon = pillar.icon;
+      <section
+        aria-label="Core capabilities"
+        className="border-y border-line bg-white/90 py-4">
+        <div className="marquee-wrap marquee-mask mx-auto max-w-7xl overflow-hidden px-4 sm:px-6 lg:px-8">
+          <div className="marquee-track py-1">
+            {[0, 1, 2, 3].map((copy) => {
+              const isClone = copy > 0;
               return (
-                <Link
-                  key={pillar.title}
-                  href={pillar.href}
-                  className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-line bg-cream/85 px-3 py-1.5 text-xs font-medium text-ink shadow-[0_1px_2px_rgba(28,43,40,0.03)] transition-[transform,border-color,background-color,color,box-shadow] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] xl:px-3.5 xl:text-[13px] [@media(hover:hover)_and_(pointer:fine)]:hover:-translate-y-0.5 [@media(hover:hover)_and_(pointer:fine)]:hover:border-teal/40 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-teal-soft/80 [@media(hover:hover)_and_(pointer:fine)]:hover:text-teal-deep [@media(hover:hover)_and_(pointer:fine)]:hover:shadow-[0_6px_16px_rgba(14,95,91,0.08)] active:scale-[0.97]">
-                  <Icon
-                    className="h-3.5 w-3.5 shrink-0 text-teal transition-colors duration-200 group-hover:text-teal-deep"
-                    aria-hidden
-                  />
-                  <span>{pillar.title}</span>
-                </Link>
+                <div
+                  key={copy}
+                  aria-hidden={isClone || undefined}
+                  className={`flex shrink-0 items-center gap-3 pr-3 ${
+                    isClone ? 'marquee-clone' : ''
+                  }`}>
+                  {PILLARS.map((pillar) => {
+                    const Icon = pillar.icon;
+                    return (
+                      <Link
+                        key={`${copy}-${pillar.title}`}
+                        href={pillar.href}
+                        tabIndex={isClone ? -1 : undefined}
+                        className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-line bg-cream/90 px-3.5 py-1.5 text-[13px] font-medium text-ink shadow-[0_1px_2px_rgba(28,43,40,0.03)] transition-[transform,border-color,background-color,color,box-shadow] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] [@media(hover:hover)_and_(pointer:fine)]:hover:-translate-y-0.5 [@media(hover:hover)_and_(pointer:fine)]:hover:border-teal/40 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-teal-soft/85 [@media(hover:hover)_and_(pointer:fine)]:hover:text-teal-deep [@media(hover:hover)_and_(pointer:fine)]:hover:shadow-[0_6px_16px_rgba(14,95,91,0.08)] active:scale-[0.97]">
+                        <span className="flex h-5 w-5 items-center justify-center rounded-full bg-teal-soft/90 text-teal transition-colors duration-200 group-hover:bg-white group-hover:text-teal-deep">
+                          <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden />
+                        </span>
+                        <span>{pillar.title}</span>
+                      </Link>
+                    );
+                  })}
+                </div>
               );
             })}
           </div>
@@ -201,7 +201,7 @@ export default function HomePage() {
           <p className="mt-4 max-w-2xl text-muted">
             Today&apos;s appointments, waiting patients, open and unsigned
             notes, billing figures and quick actions - with an activity feed and
-            audit log underneath. This is an illustrative preview of the Voquare
+            audit log underneath. This is an illustrative preview of the Voqare
             dashboard.
           </p>
         </Reveal>
@@ -219,7 +219,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <p className="text-sm font-semibold uppercase tracking-wider text-teal">
-              What Voquare handles
+              What Voqare handles
             </p>
             <h2 className="mt-2 max-w-2xl text-3xl sm:text-4xl">
               Everything the clinic day touches.
@@ -356,7 +356,7 @@ export default function HomePage() {
               ))}
             </ul>
             <p className="mt-6 text-[15px] leading-relaxed text-muted">
-              No invented stories, no borrowed praise. Voquare is shaped by the
+              No invented stories, no borrowed praise. Voqare is shaped by the
               daily work of small and mid-sized clinics - registration queues,
               repeat visits, lab follow-ups, billing at the desk - and judged on
               whether that work gets quieter.
@@ -416,7 +416,7 @@ export default function HomePage() {
             <div className="grid items-center gap-10 lg:grid-cols-2">
               <div>
                 <h2 className="text-3xl text-white sm:text-4xl">
-                  Be first in line when Voquare launches.
+                  Be first in line when Voqare launches.
                 </h2>
                 <p className="mt-4 max-w-md leading-relaxed text-white/80">
                   Join the launch list for early access and onboarding updates.

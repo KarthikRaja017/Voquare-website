@@ -7,9 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <div className="inline-block rounded-2xl bg-white p-1.5">
-              <Logo />
-            </div>
+            <Logo tone="dark" />
             <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-white/75">
               Calm clinic management software - patients, appointments, medical
               records, billing, staff and permissions, in one place.
@@ -17,9 +15,9 @@ export default function Footer() {
             <p className="mt-4 text-sm text-white/60">
               Contact:{' '}
               <a
-                href="mailto:contact@voquare.com"
+                href="mailto:contact@Voqare.com"
                 className="text-white underline underline-offset-2">
-                contact@voquare.com
+                contact@Voqare.com
               </a>
               <span className="text-white/45"> (placeholder)</span>
             </p>
@@ -62,7 +60,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-[15px]">
               <li>
                 <Link href="/about" className="text-white/85 hover:text-white">
-                  About Voquare
+                  About Voqare
                 </Link>
               </li>
               <li>
@@ -105,13 +103,13 @@ export default function Footer() {
               </li>
             </ul>
             <p className="mt-4 text-sm leading-relaxed text-white/55">
-              Voquare is in pre-launch. Privacy and terms documents will be
+              Voqare is in pre-launch. Privacy and terms documents will be
               published before launch.
             </p>
           </div>
         </div>
         <div className="mt-12 flex flex-col gap-2 border-t border-white/15 pt-6 text-sm text-white/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Voquare. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Voqare. All rights reserved.</p>
           <p>Built for real clinic workflows in India.</p>
         </div>
       </div>
