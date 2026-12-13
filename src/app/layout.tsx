@@ -22,7 +22,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://Voqare.com'),
   title: {
-    default: 'Voqare - Calm clinic management software',
+    default: 'Voqare - Calm Health Care management software',
     template: '%s | Voqare',
   },
   description:
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'Voqare',
-    title: 'Voqare - Calm clinic management software',
+    title: 'Voqare - Calm Health Care management software',
     description:
       'Patients, appointments, medical records, billing, staff and permissions - one calm system for your clinic.',
     images: [

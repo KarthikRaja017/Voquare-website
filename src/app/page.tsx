@@ -24,7 +24,7 @@ import Reveal from '@/components/ui/Reveal';
 import { FAQS, FEATURES, ROLES } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: 'Voqare - Calm clinic management software',
+  title: 'Voqare - Calm Health Care management software',
   description:
     'Voqare is web software for clinics in India: patients, appointments, medical records, billing, staff and permissions - in one calm, auditable place.',
 };
