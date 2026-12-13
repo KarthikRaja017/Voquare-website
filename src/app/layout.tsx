@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'Voqare - Calm clinic management software',
+    title: 'Voqare - Calm Health Care management software',
     description:
       'Patients, appointments, medical records, billing, staff and permissions - one calm system for your clinic.',
     images: ['/favicon.png?v=2'],
