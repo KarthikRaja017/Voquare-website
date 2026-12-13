@@ -1,5 +1,6 @@
 # Voqare - Calm clinic management software
 
+
 Pre-launch marketing website for **Voqare**, web software for clinics in India:
 patients, appointments, medical records, billing, staff and permissions - in one
 calm, auditable place. Built with Next.js 16 (App Router), TypeScript, Tailwind
